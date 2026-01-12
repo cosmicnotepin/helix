@@ -1,4 +1,4 @@
-theme = "dracula"
+theme = "ao"
 
 [editor]
 end-of-line-diagnostics = "hint"
@@ -7,3 +7,4 @@ cursor-line = "warning" # show warnings and errors on the cursorline inline
 
 [keys.normal."-"]
 p = "@oprint(f\"<esc>Pa: {<esc>pla\"<esc>ld"
+r = "@oprintln!(\"<esc>Pa: {:?}\", <esc>pa);<esc>"
